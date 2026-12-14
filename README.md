@@ -1,28 +1,24 @@
-<h1 align="center">Alptekin Yanık</h1>
+![Alptekin Yanık — Platform Engineering, DevOps and SRE](./alptekin-terminal.gif)
 
-<p align="center">
-  <strong>Platform Engineer · DevOps · Site Reliability</strong>
-</p>
+## About Me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Kubernetes-1D3557?style=flat-square" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Platform%20Engineering-0F766E?style=flat-square" alt="Platform Engineering">
-  <img src="https://img.shields.io/badge/Site%20Reliability-1D3557?style=flat-square" alt="Site Reliability">
-</p>
+I'm Alptekin Yanık, a Platform & DevOps Engineer based in Ankara, Türkiye.
+I build and operate Kubernetes platforms, automate cluster provisioning and
+application delivery, and troubleshoot issues across infrastructure and
+application layers.
 
-I work on Kubernetes platforms and the automation that keeps them running.
-My work spans cluster lifecycle, delivery pipelines, identity integration,
-and troubleshooting across the application and infrastructure layers.
+I enjoy tracing a problem across layers, from a failing ingress route to a
+node or container runtime, and turning the fix into something repeatable.
 
-### What I work with
+## What I Work With
 
-| Area | Tools and systems |
+| Area | Tools |
 | --- | --- |
 | Kubernetes platforms | Kubernetes, OKD / OpenShift, Kubespray |
-| Deployment and automation | Tekton, GitLab CI/CD, Ansible |
+| Automation and CI/CD | Ansible, Tekton, GitLab CI/CD |
 | Identity and traffic | Keycloak, OIDC, HAProxy, NGINX |
-| Runtime and diagnostics | Linux, CRI-O, Pinpoint APM |
+| Runtime and troubleshooting | Linux, CRI-O, Pinpoint APM |
 
-### Writing
+## Writing
 
-[Read my articles on Medium](https://medium.com/@alptekin_ynk)
+[Read my articles on Medium →](https://medium.com/@alptekin_ynk)
